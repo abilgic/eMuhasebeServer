@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="eMuhasebeServer.Application/eMuhasebeServer.Application.csproj" />
+    <Project Path="eMuhasebeServer.Domain/eMuhasebeServer.Domain.csproj" />
+    <Project Path="eMuhasebeServer.Infrastructure/eMuhasebeServer.Infrastructure.csproj" />
+    <Project Path="eMuhasebeServer.WebAPI/eMuhasebeServer.WebAPI.csproj" />
+  </Folder>
+  <Folder Name="/test/" />
+</Solution>

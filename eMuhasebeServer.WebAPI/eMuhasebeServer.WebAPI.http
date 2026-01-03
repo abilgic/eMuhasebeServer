@@ -1,0 +1,6 @@
+@eMuhasebeServer.WebAPI_HostAddress = http://localhost:5260
+
+GET {{eMuhasebeServer.WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
